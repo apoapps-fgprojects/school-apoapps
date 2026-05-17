@@ -1,0 +1,123 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "course": "REDES INDUSTRIALES DE COMPUTADORAS",
+      "code": "MXL2601-IME119-03",
+      "title": "Practica #4: Wireless LAN Controller",
+      "due_date": "2026-05-17",
+      "due_time": "22:00",
+      "status": "pendiente",
+      "urgency": "hoy"
+    },
+    {
+      "id": "2",
+      "course": "Ser Humano y Ética (En línea)",
+      "code": "MXL2601-HU402-45-OL",
+      "title": "AA21-S15: Códigos de ética profesional",
+      "due_date": "2026-05-17",
+      "due_time": "23:59",
+      "status": "pendiente",
+      "urgency": "hoy"
+    },
+    {
+      "id": "3",
+      "course": "PROCESAMIENTO DIGITAL DE SEÑALES PARA MECATRÓNICA",
+      "code": "MXL2601-IME301-01",
+      "title": "Práctica 8",
+      "due_date": "2026-05-18",
+      "due_time": "23:59",
+      "status": "pendiente",
+      "urgency": "mañana"
+    },
+    {
+      "id": "4",
+      "course": "PROCESAMIENTO DIGITAL DE SEÑALES PARA MECATRÓNICA",
+      "code": "MXL2601-IME301-01",
+      "title": "Práctica 9",
+      "due_date": "2026-05-18",
+      "due_time": "23:59",
+      "status": "pendiente",
+      "urgency": "mañana"
+    },
+    {
+      "id": "5",
+      "course": "Ser Humano y Ética (En línea)",
+      "code": "MXL2601-HU402-45-OL",
+      "title": "AA22-S16: Responsabilidad social empresarial",
+      "due_date": "2026-05-20",
+      "due_time": "23:59",
+      "status": "pendiente",
+      "urgency": "próximo"
+    },
+    {
+      "id": "6",
+      "course": "ENGINEERING PROJECT (CAPSTONE)",
+      "code": "MXL2601-ICE114-01",
+      "title": "Final Phase Report and Presentation",
+      "due_date": "2026-05-23",
+      "due_time": "23:59",
+      "status": "pendiente",
+      "urgency": "próximo"
+    },
+    {
+      "id": "7",
+      "course": "Ser Humano y Ética (En línea)",
+      "code": "MXL2601-HU402-45-OL",
+      "title": "AA23-S16: Profesionales y voluntarios",
+      "due_date": "2026-05-24",
+      "due_time": "23:59",
+      "status": "pendiente",
+      "urgency": "próximo"
+    },
+    {
+      "id": "8",
+      "course": "ROBÓTICA INDUSTRIAL 2026-1",
+      "code": "MXL2601-CE433-01",
+      "title": "Examen #3",
+      "due_date": "2026-05-26",
+      "due_time": "15:00",
+      "status": "evento",
+      "urgency": "próximo"
+    },
+    {
+      "id": "9",
+      "course": "ROBÓTICA INDUSTRIAL 2026-1",
+      "code": "MXL2601-CE433-01",
+      "title": "Actividad Dinámica de Manipuladores (Ecuaciones de Movimiento Robot)",
+      "due_date": "2026-05-13",
+      "due_time": "15:00",
+      "status": "atrasado",
+      "urgency": "vencido"
+    },
+    {
+      "id": "10",
+      "course": "ENGINEERING PROJECT (CAPSTONE)",
+      "code": "MXL2601-ICE114-01",
+      "title": "Definition Phase Report and Presentation",
+      "due_date": "2026-02-20",
+      "status": "atrasado",
+      "urgency": "vencido"
+    },
+    {
+      "id": "11",
+      "course": "ENGINEERING PROJECT (CAPSTONE)",
+      "code": "MXL2601-ICE114-01",
+      "title": "Interim Phase Report and Presentation",
+      "due_date": "2026-03-27",
+      "status": "atrasado",
+      "urgency": "vencido"
+    },
+    {
+      "id": "12",
+      "course": "ENGINEERING PROJECT (CAPSTONE)",
+      "code": "MXL2601-ICE114-01",
+      "title": "Preliminary Solutions Phase Report and Presentation",
+      "due_date": "2026-04-24",
+      "status": "atrasado",
+      "urgency": "vencido"
+    }
+  ],
+  "last_updated": "2026-05-17T14:45:00-07:00",
+  "last_scrape_url": "https://cetys.blackboard.com/ultra/stream"
+}
